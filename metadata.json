@@ -1,0 +1,6 @@
+{
+  "name": "Ponto de Obra",
+  "description": "Aplicativo de registro de ponto e cadastro de obras para trabalhadores da construção civil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
